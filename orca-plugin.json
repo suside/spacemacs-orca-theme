@@ -1,0 +1,41 @@
+{
+  "manifestVersion": 2,
+  "id": "spacemacs-orca-theme",
+  "publisher": "suside",
+  "name": "Spacemacs for Orca",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Classic Spacemacs Dark and Light themes for Orca, covering the application UI, syntax highlighting, and integrated terminal.",
+  "license": "MIT",
+  "repository": "https://github.com/suside/spacemacs-orca-theme",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "spacemacs-dark",
+        "title": "Spacemacs Dark",
+        "path": "themes/spacemacs-dark.json"
+      },
+      {
+        "id": "spacemacs-light",
+        "title": "Spacemacs Light",
+        "path": "themes/spacemacs-light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "spacemacs-dark",
+        "title": "Spacemacs Dark",
+        "path": "terminal/spacemacs-dark.json"
+      },
+      {
+        "id": "spacemacs-light",
+        "title": "Spacemacs Light",
+        "path": "terminal/spacemacs-light.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
